@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darrell A. Sarino | Information Systems Analyst, QA Engineer, Mechanical Engineer</title>
+<meta name="description" content="Darrell A. Sarino: Information Systems Analyst, QA Engineer and Mechanical Engineer from Ormoc City. GIS mapping, test automation, data analysis. Also, the tea.">
+<style>
+:root{--bg:#f1edff;--card:#ffffff;--ink:#1a1033;--muted:#5d5478;--accent:#e4156b;--hl:#ffe14d;--line:#1a1033;--font:"Trebuchet MS","Segoe UI",system-ui,sans-serif;--head:"Arial Black","Helvetica Neue",Impact,sans-serif}
+body.serious{--bg:#ffffff;--card:#f6f7f9;--ink:#14213d;--muted:#4a5568;--accent:#1f4e8c;--hl:#dbe7f7;--line:#cfd6df;--head:Georgia,"Times New Roman",serif;--font:Calibri,"Segoe UI",system-ui,sans-serif}
+@media(prefers-color-scheme:dark){
+:root{--bg:#150d2b;--card:#21163f;--ink:#f4efff;--muted:#b8aed6;--accent:#ff5fa2;--hl:#ffe14d;--line:#f4efff}
+body.serious{--bg:#0f1624;--card:#18223a;--ink:#e8edf6;--muted:#a9b4c8;--accent:#7fb2f0;--hl:#24395c;--line:#2d3b57}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--font)}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px}
+.brand{font:700 15px var(--head)}
+.switch{display:flex;border:2px solid var(--line);border-radius:999px;overflow:hidden}
+.switch button{font:600 14px var(--font);border:0;padding:7px 14px;background:transparent;color:var(--ink);cursor:pointer}
+.switch button[aria-pressed="true"]{background:var(--accent);color:#fff}
+.switch button:focus-visible,a:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+h1{font:900 clamp(2.4rem,9vw,4.2rem)/1 var(--head);margin:36px 0 8px;letter-spacing:-.02em}
+body.serious h1{font-weight:700;letter-spacing:0}
+h2{font:900 1.5rem/1.2 var(--head);margin:64px 0 18px}
+.pitch{border:2px solid var(--line);border-radius:14px;background:var(--card);padding:6px 20px 18px}
+.pitch h2{margin-top:18px}
+.cline{margin:0 0 14px}
+#contact{margin-bottom:8px}
+body.serious h2{font-weight:700;border-bottom:2px solid var(--line);padding-bottom:6px}
+.sub{font-size:1.15rem;color:var(--muted);margin:0 0 20px}
+.hl{background:var(--hl);padding:0 .25em;color:var(--ink)}
+.chat{display:flex;flex-direction:column;gap:14px;margin:28px 0 32px}
+.bub{width:fit-content;max-width:88%;padding:10px 14px;border-radius:18px;background:var(--card);border:2px solid var(--line)}
+.bub.me{align-self:flex-end;background:var(--accent);color:#fff;border-color:var(--accent)}
+.bub small{display:block;color:var(--muted);font-size:.75rem}
+.bub.me small{color:#ffd9ea}
+.bub{animation:pop .4s both}.bub:nth-child(2){animation-delay:.7s}.bub:nth-child(3){animation-delay:1.4s}.bub:nth-child(4){animation-delay:2.1s}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.bub{animation:none}}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.btn{display:inline-block;padding:10px 18px;border:2px solid var(--line);border-radius:10px;text-decoration:none;font-weight:700;color:var(--ink);background:var(--card)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0}
+.stat{border:2px solid var(--line);border-radius:12px;padding:12px;background:var(--card)}
+.stat b{display:block;font:900 1.6rem var(--head)}
+.stat span{color:var(--muted);font-size:.9rem}
+.case{border-left:5px solid var(--accent);padding:2px 0 2px 16px;margin:0 0 28px}
+.case h3{margin:0;font-size:1.1rem}
+.case .meta{color:var(--muted);font-size:.9rem;margin:2px 0 8px}
+.case .joke{font-style:italic;margin:0 0 6px}
+.case ul{margin:6px 0 0;padding-left:20px}
+.case li{margin:3px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.chips li{border:2px solid var(--line);border-radius:999px;padding:3px 12px;background:var(--card);font-size:.95rem}
+footer{margin:60px 0 40px;color:var(--muted);font-size:.9rem}
+body:not(.serious) .s{display:none}
+body.serious .d{display:none}
+body.serious .bub{animation:none}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <span class="brand">D. A. Sarino</span>
+  <div class="switch" role="group" aria-label="Choose page mode">
+    <button id="bDrama" aria-pressed="true">Drama mode</button>
+    <button id="bSerious" aria-pressed="false">Serious mode</button>
+  </div>
+</div></header>
+
+<main class="wrap">
+  <section>
+    <h1 id="name"></h1>
+    <p class="sub" id="title"></p>
+    <div class="chat d" id="chat" aria-label="Group chat introduction"></div>
+    <p class="s" id="summary"></p>
+    <div class="btns" id="btns"></div>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <section>
+    <h2 id="expHead"></h2>
+    <div id="exp"></div>
+  </section>
+
+  <section>
+    <h2 id="skillHead"></h2>
+    <ul class="chips" id="skills"></ul>
+  </section>
+
+  <section>
+    <h2 id="eduHead"></h2>
+    <p id="edu"></p>
+  </section>
+
+  <section class="pitch">
+    <h2 id="hireHead"></h2>
+    <p id="hire"></p>
+  </section>
+
+  <section>
+    <h2 id="contactHead"></h2>
+    <p id="contact" class="cline"></p>
+    <div class="btns" id="cbtns"></div>
+  </section>
+  <footer id="foot"></footer>
+</main>
+
+<script>
+/* =====================================================
+   EDIT HERE. Everything on the page comes from this block.
+   Change the text between the quotes, save, refresh.
+   "d" = Drama mode text, "s" = Serious mode text.
+   ===================================================== */
+const DATA = {
+  name: "Darrell A. Sarino",
+  email: "sarinodarrell@gmail.com",
+  location: "Ormoc City, Leyte, Philippines",
+  resumeFile: "Darrell_Sarino_Resume.docx",   // put this file in the same repo folder
+  title: {
+    d: "Information Systems Analyst. QA Engineer. Mechanical Engineer. Professional finder of what's broken.",
+    s: "Information Systems Analyst | QA Engineer | Mechanical Engineer"
+  },
+  summary: "Information Systems Analyst, QA/Test Engineer, and Maintenance Supervisor with experience in GIS mapping (QGIS), data analysis, workflow automation, and functional, regression, performance, and automation testing, Selenium WebDriver, SQL, and Agile methodologies. Skilled in supervising teams, planning maintenance schedules, preparing materials and reports, and ensuring operational efficiency, system reliability, and compliance with industry standards.",
+  chat: [
+    {who:"Everyone", me:false, t:"Look who's finding another job again."},
+    {who:"Darrell", me:true, t:"Guilty. I'm looking for a company that keeps a loyal person for good."},
+    {who:"Everyone", me:false, t:"Work from home?"},
+    {who:"Darrell", me:true, t:"Gladly. Zero commute, full focus, and my only coworker is the rice cooker. Still no complaints."},
+    {who:"Darrell", me:true, t:"Scroll down, stay a while. The receipts come with a smile."}
+  ],
+  stats: [
+    {n:"2+", l:"years testing software for a living"},
+    {n:"8", l:"roles, zero boring ones"},
+    {n:"1", l:"Leyte, fully mapped (ask me how)"},
+    {n:"∞", l:"opinions about other people's business"}
+  ],
+  expHead: {d: "The Receipts (Work Experience)", s: "Professional Experience"},
+  exp: [
+    { co:"Philippine Statistics Authority (PSA) – Leyte", role:"Information Systems Analyst I (Contract of Service)", dates:"July 2026 – December 2026",
+      joke:"Six months, one province, and somehow I'm the one explaining borders to municipalities. Peak drama.",
+      bullets:[
+        "Trained in QGIS; combine and validate municipal and provincial maps of Leyte for the 2027 Community-Based Monitoring System (CBMS) and for updated base maps supporting future PSA surveys.",
+        "Developed an email-sending automation with a Google Sheets reply dashboard so responses are tracked in one sheet instead of a cluttered inbox.",
+        "Built automation tools for data matching and for the Individual Performance Commitment and Review (IPCR) used in the office.",
+        "Analyzed data and produced infographics to communicate findings clearly.",
+        "Presented CBMS maps and explained the system and its uses to LGUs and municipalities across Leyte."
+      ]},
+    { co:"RA Geothermal Solutions Inc.", role:"Well Test Engineer", dates:"January 2026 – June 2026",
+      joke:"Revived wells. Yes, I bring dead things back to life. No, it's not on the resume under 'hobbies'.",
+      bullets:["Led a team in well revival operations, including HD, VD, and gas bleed system setups.","Controlled gas bleeding tasks to meet project and safety requirements.","Wrote daily reports and recorded all materials used to keep documentation accurate."]},
+    { co:"Integral Industrial Management Corp.", role:"Project Engineer", dates:"August 2025 – December 2025",
+      joke:"Ran a steam trap maintenance program. If it leaks, whistles, or complains, I've met it.",
+      bullets:["Supervised a team executing the Steam Trap Maintenance Program, including drain pot cleaning and steam trap servicing.","Prepared weekly accomplishment reports and documented all required materials.","Planned, scheduled, and coordinated maintenance activities for timely completion."]},
+    { co:"VINRIO Construction Corporation", role:"Well Test Engineer", dates:"April 2025 – August 2025",
+      joke:"Well revival for EDC geothermal plants. The wells had issues. I helped them work through it.",
+      bullets:["Supervised a team in well revival operations for EDC geothermal power plants.","Prepared daily accomplishment reports and detailed materials-usage reports."]},
+    { co:"Accenture Inc.", role:"Quality Assurance Engineer", dates:"February 2023 – April 2025",
+      joke:"Paid to say \"that doesn't work\" with evidence. Developers loved me. (Developers did not love me.)",
+      bullets:[
+        "Performed functional, regression, performance, accessibility, and automation testing against client and industry standards.",
+        "Designed and executed test cases; tracked defects in Azure DevOps with development, product, and UI/UX teams.",
+        "Developed and maintained Selenium WebDriver automation scripts and supported CI/CD pipelines.",
+        "Validated backend data with SQL across PostgreSQL, MSSQL, and MySQL; monitored performance logs.",
+        "Delivered test reports, coordinated User Acceptance Testing (UAT), joined Agile/Scrum ceremonies, and led client demos."
+      ]},
+    { co:"EVC Consultancy and Engineering Services", role:"Cadet Engineer", dates:"November 2022 – December 2022",
+      joke:"Two months, one geothermal repair tool, and a boom truck I tracked like it owed me money.",
+      bullets:["Provided maintenance support for the Geothermal Wellhead Equipment Repair Tool (GWERT) project.","Monitored project materials and tracked Boom Truck and Crane usage."]},
+    { co:"FGS Construction", role:"Site Monitoring Engineer", dates:"November 2022",
+      joke:"Watched people work for a living. Professionally nosy, long before it was cool.",
+      bullets:["Monitored work activities and compiled progress and performance reports.","Enforced safety procedures and identified hazards."]},
+    { co:"Daiso Japan", role:"Inventory Clerk", dates:"October 2020 – December 2020",
+      joke:"Where it all began: shelves, cargo, and customers asking where the thing is. It's always aisle 4.",
+      bullets:["Managed inventory received from cargo and organized products for display and sale.","Assisted customers with inquiries and purchases."]}
+  ],
+  skillHead: {d: "Things I'm Annoyingly Good At", s: "Skills"},
+  skills: ["QGIS","GIS Map Validation","Google Sheets Automation","Data Analysis","Data Matching","Infographics","Selenium WebDriver","SQL (PostgreSQL, MSSQL, MySQL)","Azure DevOps","CI/CD","Agile/Scrum","Functional & Regression Testing","Performance & Accessibility Testing","UAT","Team Supervision","Maintenance Planning","Reporting & Documentation"],
+  eduHead: {d: "The Origin Story", s: "Education"},
+  edu: "Bachelor of Science in Mechanical Engineering, Eastern Visayas State University, 2016 – 2020",
+  hire: {
+    head: {d: "Please Hire Me (A Totally Humble Plea)", s: "Career Objective"},
+    text: {
+      d: "Let's be honest: I've been a mechanical engineer, a QA engineer, a GIS mapper, a steam trap whisperer, and an inventory clerk. Every job taught me something new, and I picked it up fast, because I'm versatile and I can be taught anything you throw at me. The only thing missing is a company that wants to keep me. So hire me, and I'll be loyal to your company and stay for good. Think of it as a long-term relationship, with fewer red flags and better reports.",
+      s: "Seeking a long-term role where I can apply my engineering, QA, and information systems experience, learn new skills quickly, and grow with the organization."
+    }
+  },
+  contactHead: {d: "Slide Into My Inbox (Spill the Tea)", s: "Contact"},
+  teaButton: {d: "Spill the tea", s: "Email me"},
+  teaSubject: "Hi Darrell, let's have some tea",
+  contactNote: {d: "Hiring? Collaborating? Spilling the tea? Have a cup with me? All welcome. In that order of priority. Mostly.", s: "Available for opportunities after December 31, 2026."},
+  footer: {d: "Built with dreams and mild gossip. No workers were harmed in the making of this page.", s: "© Darrell A. Sarino"}
+};
+/* ===================== end of edit block ===================== */
+
+const $=id=>document.getElementById(id);
+const el=(tag,cls,html)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dual=(id,o,tag="span")=>{const w=$(id);w.innerHTML='';w.append(el(tag,"d",esc(o.d)),el(tag,"s",esc(o.s)))};
+
+$("name").textContent=DATA.name;
+dual("title",DATA.title);
+$("summary").textContent=DATA.summary;
+DATA.chat.forEach(m=>$("chat").append(el("div","bub"+(m.me?" me":""),"<small>"+esc(m.who)+"</small>"+esc(m.t))));
+$("btns").innerHTML='<a class="btn main" href="mailto:'+esc(DATA.email)+'">Email me</a><a class="btn" href="'+esc(DATA.resumeFile)+'" download>Download resume (.docx)</a>';
+DATA.stats.forEach(s=>$("stats").append(el("div","stat d","<b>"+esc(s.n)+"</b><span>"+esc(s.l)+"</span>")));
+dual("hireHead",DATA.hire.head);dual("hire",DATA.hire.text);
+dual("expHead",DATA.expHead);dual("skillHead",DATA.skillHead);dual("eduHead",DATA.eduHead);dual("contactHead",DATA.contactHead);
+DATA.exp.forEach(x=>{
+  const c=el("article","case");
+  c.append(el("h3",null,esc(x.role)+", "+esc(x.co)));
+  c.append(el("div","meta",esc(x.dates)));
+  c.append(el("p","joke d",esc(x.joke)));
+  const ul=el("ul","s");x.bullets.forEach(b=>ul.append(el("li",null,esc(b))));c.append(ul);
+  $("exp").append(c);
+});
+DATA.skills.forEach(s=>$("skills").append(el("li",null,esc(s))));
+$("edu").textContent=DATA.edu;
+$("contact").innerHTML='<span class="d">'+esc(DATA.contactNote.d)+'</span><span class="s">'+esc(DATA.contactNote.s)+'</span>';
+$("cbtns").innerHTML='<a class="btn main" href="mailto:'+esc(DATA.email)+'?subject='+encodeURIComponent(DATA.teaSubject)+'"><span class="d">'+esc(DATA.teaButton.d)+'</span><span class="s">'+esc(DATA.teaButton.s)+'</span></a><span class="cline">'+esc(DATA.email)+' | '+esc(DATA.location)+'</span>';
+dual("foot",DATA.footer);
+
+function setMode(serious){
+  document.body.classList.toggle("serious",serious);
+  $("bDrama").setAttribute("aria-pressed",String(!serious));
+  $("bSerious").setAttribute("aria-pressed",String(serious));
+  try{localStorage.setItem("mode",serious?"serious":"drama")}catch(e){}
+}
+$("bDrama").onclick=()=>setMode(false);
+$("bSerious").onclick=()=>setMode(true);
+try{if(localStorage.getItem("mode")==="serious")setMode(true)}catch(e){}
+if(location.hash==="#serious")setMode(true);
+</script>
+</body>
+</html>
