@@ -25,12 +25,16 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 .switch button:focus-visible,a:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
 h1{font:900 clamp(2.4rem,9vw,4.2rem)/1 var(--head);margin:36px 0 8px;letter-spacing:-.02em}
 body.serious h1{font-weight:700;letter-spacing:0}
-h2{font:900 1.5rem/1.2 var(--head);margin:52px 0 16px}
+h2{font:900 1.5rem/1.2 var(--head);margin:64px 0 18px}
+.pitch{border:2px solid var(--line);border-radius:14px;background:var(--card);padding:6px 20px 18px}
+.pitch h2{margin-top:18px}
+.cline{margin:0 0 14px}
+#contact{margin-bottom:8px}
 body.serious h2{font-weight:700;border-bottom:2px solid var(--line);padding-bottom:6px}
 .sub{font-size:1.15rem;color:var(--muted);margin:0 0 20px}
 .hl{background:var(--hl);padding:0 .25em;color:var(--ink)}
-.chat{display:flex;flex-direction:column;gap:10px;margin:24px 0}
-.bub{max-width:88%;padding:10px 14px;border-radius:18px;background:var(--card);border:2px solid var(--line)}
+.chat{display:flex;flex-direction:column;gap:14px;margin:28px 0 32px}
+.bub{width:fit-content;max-width:88%;padding:10px 14px;border-radius:18px;background:var(--card);border:2px solid var(--line)}
 .bub.me{align-self:flex-end;background:var(--accent);color:#fff;border-color:var(--accent)}
 .bub small{display:block;color:var(--muted);font-size:.75rem}
 .bub.me small{color:#ffd9ea}
@@ -53,8 +57,8 @@ body.serious h2{font-weight:700;border-bottom:2px solid var(--line);padding-bott
 .chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
 .chips li{border:2px solid var(--line);border-radius:999px;padding:3px 12px;background:var(--card);font-size:.95rem}
 footer{margin:60px 0 40px;color:var(--muted);font-size:.9rem}
-.d{display:revert}.s{display:none}
-body.serious .d{display:none}body.serious .s{display:revert}
+body:not(.serious) .s{display:none}
+body.serious .d{display:none}
 body.serious .bub{animation:none}
 </style>
 </head>
@@ -92,9 +96,15 @@ body.serious .bub{animation:none}
     <p id="edu"></p>
   </section>
 
+  <section class="pitch">
+    <h2 id="hireHead"></h2>
+    <p id="hire"></p>
+  </section>
+
   <section>
     <h2 id="contactHead"></h2>
-    <p id="contact"></p>
+    <p id="contact" class="cline"></p>
+    <div class="btns" id="cbtns"></div>
   </section>
   <footer id="foot"></footer>
 </main>
@@ -116,10 +126,11 @@ const DATA = {
   },
   summary: "Information Systems Analyst, QA/Test Engineer, and Maintenance Supervisor with experience in GIS mapping (QGIS), data analysis, workflow automation, and functional, regression, performance, and automation testing, Selenium WebDriver, SQL, and Agile methodologies. Skilled in supervising teams, planning maintenance schedules, preparing materials and reports, and ensuring operational efficiency, system reliability, and compliance with industry standards.",
   chat: [
-    {who:"Everyone", me:false, t:"Okay but who's the new analyst at PSA Leyte?"},
-    {who:"Everyone", me:false, t:"Does he actually work or is he just here for the office drama?"},
-    {who:"Darrell", me:true, t:"Both. I do the work. I just enjoy the drama more. Don't tell my IPCR."},
-    {who:"Darrell", me:true, t:"Scroll down. The receipts are below."}
+    {who:"Everyone", me:false, t:"Look who's finding another job again."},
+    {who:"Darrell", me:true, t:"Guilty. I'm looking for a company that keeps a loyal person for good."},
+    {who:"Everyone", me:false, t:"Work from home?"},
+    {who:"Darrell", me:true, t:"Gladly. Zero commute, full focus, and my only coworker is the rice cooker. Still no complaints."},
+    {who:"Darrell", me:true, t:"Scroll down, stay a while. The receipts come with a smile."}
   ],
   stats: [
     {n:"2+", l:"years testing software for a living"},
@@ -170,9 +181,18 @@ const DATA = {
   skills: ["QGIS","GIS Map Validation","Google Sheets Automation","Data Analysis","Data Matching","Infographics","Selenium WebDriver","SQL (PostgreSQL, MSSQL, MySQL)","Azure DevOps","CI/CD","Agile/Scrum","Functional & Regression Testing","Performance & Accessibility Testing","UAT","Team Supervision","Maintenance Planning","Reporting & Documentation"],
   eduHead: {d: "The Origin Story", s: "Education"},
   edu: "Bachelor of Science in Mechanical Engineering, Eastern Visayas State University, 2016 – 2020",
-  contactHead: {d: "Slide Into My Inbox", s: "Contact"},
-  contactNote: {d: "Hiring? Collaborating? Have tea? All welcome. In that order of priority. Mostly.", s: "Available for opportunities after December 31, 2026."},
-  footer: {d: "Built with caffeine and mild gossip. No coworkers were harmed in the making of this page.", s: "© Darrell A. Sarino"}
+  hire: {
+    head: {d: "Please Hire Me (A Totally Humble Plea)", s: "Career Objective"},
+    text: {
+      d: "Let's be honest: I've been a mechanical engineer, a QA engineer, a GIS mapper, a steam trap whisperer, and an inventory clerk. Every job taught me something new, and I picked it up fast, because I'm versatile and I can be taught anything you throw at me. The only thing missing is a company that wants to keep me. So hire me, and I'll be loyal to your company and stay for good. Think of it as a long-term relationship, with fewer red flags and better reports.",
+      s: "Seeking a long-term role where I can apply my engineering, QA, and information systems experience, learn new skills quickly, and grow with the organization."
+    }
+  },
+  contactHead: {d: "Slide Into My Inbox (Spill the Tea)", s: "Contact"},
+  teaButton: {d: "Spill the tea", s: "Email me"},
+  teaSubject: "Hi Darrell, let's have some tea",
+  contactNote: {d: "Hiring? Collaborating? Spilling the tea? Have a cup with me? All welcome. In that order of priority. Mostly.", s: "Available for opportunities after December 31, 2026."},
+  footer: {d: "Built with dreams and mild gossip. No workers were harmed in the making of this page.", s: "© Darrell A. Sarino"}
 };
 /* ===================== end of edit block ===================== */
 
@@ -187,6 +207,7 @@ $("summary").textContent=DATA.summary;
 DATA.chat.forEach(m=>$("chat").append(el("div","bub"+(m.me?" me":""),"<small>"+esc(m.who)+"</small>"+esc(m.t))));
 $("btns").innerHTML='<a class="btn main" href="mailto:'+esc(DATA.email)+'">Email me</a><a class="btn" href="'+esc(DATA.resumeFile)+'" download>Download resume (.docx)</a>';
 DATA.stats.forEach(s=>$("stats").append(el("div","stat d","<b>"+esc(s.n)+"</b><span>"+esc(s.l)+"</span>")));
+dual("hireHead",DATA.hire.head);dual("hire",DATA.hire.text);
 dual("expHead",DATA.expHead);dual("skillHead",DATA.skillHead);dual("eduHead",DATA.eduHead);dual("contactHead",DATA.contactHead);
 DATA.exp.forEach(x=>{
   const c=el("article","case");
@@ -198,7 +219,8 @@ DATA.exp.forEach(x=>{
 });
 DATA.skills.forEach(s=>$("skills").append(el("li",null,esc(s))));
 $("edu").textContent=DATA.edu;
-$("contact").innerHTML='<span class="d">'+esc(DATA.contactNote.d)+'</span><span class="s">'+esc(DATA.contactNote.s)+'</span><br><a href="mailto:'+esc(DATA.email)+'">'+esc(DATA.email)+'</a> | '+esc(DATA.location);
+$("contact").innerHTML='<span class="d">'+esc(DATA.contactNote.d)+'</span><span class="s">'+esc(DATA.contactNote.s)+'</span>';
+$("cbtns").innerHTML='<a class="btn main" href="mailto:'+esc(DATA.email)+'?subject='+encodeURIComponent(DATA.teaSubject)+'"><span class="d">'+esc(DATA.teaButton.d)+'</span><span class="s">'+esc(DATA.teaButton.s)+'</span></a><span class="cline">'+esc(DATA.email)+' | '+esc(DATA.location)+'</span>';
 dual("foot",DATA.footer);
 
 function setMode(serious){
